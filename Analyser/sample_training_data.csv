@@ -1,0 +1,48 @@
+text,department
+"street light not working near park","Electricity"
+"bus service is irregular on route 12","Transport"
+"teacher absent many days","Education"
+"garbage not collected this week","Sanitation"
+"water supply is low since monday","Water"
+"electric wires hanging dangerously","Electricity"
+"drinking water contaminated in colony","Water"
+"roads full of potholes","Transport"
+"school building needs repair","Education"
+"garbage dumping near school","Sanitation"
+text,department
+The road near my area is full of potholes and needs urgent repair,Public Works
+Streetlights are not working properly in our colony,Public Works
+A new drainage line construction is incomplete and blocking traffic,Public Works
+The water supply has been irregular for the past week,Water Supply
+Tap water in our area is contaminated and smells bad,Water Supply
+A water pipe burst is flooding the street,Water Supply
+There are frequent power cuts in our locality without prior notice,Electricity
+Voltage fluctuation is damaging our electrical appliances,Electricity
+Streetlights have been off for many days,Electricity
+City buses are overcrowded and often skip stops,Transport
+The bus stop near the hospital has no shelter,Transport
+Auto-rickshaw drivers are charging extra from passengers,Transport
+The hospital staff are rude and not attending patients properly,Health
+The ambulance service took too long to arrive during an emergency,Health
+The government hospital is running short of essential medicines,Health
+Chain snatching incidents are increasing in our area,Police
+The police station does not respond to public complaints on time,Police
+There is no proper night patrolling in our locality,Police
+The government school lacks proper drinking water facility,Education
+Teachers are frequently absent and classes are not held regularly,Education
+The mid-day meal quality in the school is very poor,Education
+Garbage is not being collected regularly in our ward,Municipality
+The drainage near the market is overflowing and causing foul smell,Municipality
+The garbage bins are overflowing and not cleared for days,Municipality
+Trees are being cut illegally near the lake,Environment
+Smoke from nearby factories is causing air pollution,Environment
+The dumping ground is too close to residential buildings,Environment
+Property tax records are not updated on the government website,Revenue
+Land registration office staff are asking for bribes,Revenue
+The property survey process is delayed unnecessarily,Revenue
+The fire alarm in the municipal building is not working,Safety
+An electric wire is hanging dangerously near the footpath,Safety
+The emergency exit in the government office is blocked,Safety
+The public toilet near the bus stand is not being cleaned regularly,Sanitation
+Drainage water is overflowing near the residential area,Sanitation
+Mosquito breeding is increasing due to stagnant water,Sanitation
